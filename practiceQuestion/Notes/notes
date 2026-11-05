@@ -1,0 +1,14 @@
+What is loop?
+A loop is  a block  of code that repeats while the condition is true.
+
+there are three types.
+1. for
+2. while
+3. do-while
+
+#For 
+it is used when we know how many times the loop run.
+                  
+                  or 
+
+it is used where, we know the condition.
